@@ -8,9 +8,10 @@
 # to commit a pull request directly
 
 # Dashboard-Overview page 
+from PIL import Image, ImageOps
+
 from data import *
 from custom import *
-from PIL import Image, ImageOps
 
 ## PAGE CONFIG
 st.set_page_config(page_title="Dashboard der Landesstelle für Statistik", layout="wide", initial_sidebar_state='expanded')
@@ -19,15 +20,15 @@ st.set_page_config(page_title="Dashboard der Landesstelle für Statistik", layou
 ## CUSTOM CSS
 st.markdown(get_custom_css(), unsafe_allow_html=True)
 
-insert_styling(226, 226, 226, 1, 255, 255, 255, 1)
+insert_styling(165, 218, 243, 1, 255, 255, 255, 1)
 
 with st.sidebar:
-    cover_img = ImageOps.expand(Image.open("img/cover_hb25.png"), border=4, fill='white')
+    cover_img = ImageOps.expand(Image.open("img/cover_hb26.png"), border=4, fill='white')
     cover_img = cover_img.resize((289, 429))
     st.image(cover_img)
                
     st.markdown("""
-    <a href="https://www.ktn.gv.at/DE/repos/files/ktn.gv.at/Abteilungen/Abt1/Dateien/PDF/Statistik/Publikationen%5fStat/Statistisches%5fHandbuch/Handbuch2025%5f2.pdf" target="_blank">
+    <a href="https://www.ktn.gv.at/DE/repos/files/ktn%2egv%2eat/Abteilungen/Abt1/Dateien/PDF/Statistik/Publikationen%5fStat/Statistisches%5fHandbuch/2026%5f10%5f23%5fHandbuch%5fonline%2epdf" target="_blank">
         <button style="padding:10px 20px; background-color:#4CAF50; color:white; border:none; border-radius:5px; cursor:pointer;">
             Download
         </button>
